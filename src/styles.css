@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #23362f;
+  background: #f6f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(218, 234, 219, 0.56), transparent 34%),
+    #f6f8f5;
+}
+
+button, input { font: inherit; }
+
+.page-shell {
+  width: min(1120px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.topbar {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5ebe4;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #23362f;
+  font: 800 20px 'Manrope', sans-serif;
+  letter-spacing: -0.8px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 9px;
+  background: #1d4738;
+  color: #f5f8f2;
+  font: 700 16px 'Manrope', sans-serif;
+}
+
+.topbar-note, .step-label, .eyebrow, .page-footer > span:first-child {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+}
+
+.topbar-note { color: #819087; }
+
+.calculator { padding: 72px 0 34px; }
+
+.intro { margin-bottom: 35px; }
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #3e7659;
+}
+
+.eyebrow-line { width: 22px; height: 1px; background: #71a282; }
+
+h1 {
+  margin: 18px 0 12px;
+  color: #1e332b;
+  font: 600 clamp(38px, 5vw, 56px)/1.08 'Manrope', sans-serif;
+  letter-spacing: -2.7px;
+}
+
+h1 span { color: #71917b; }
+
+.intro > p {
+  margin: 0;
+  color: #77847c;
+  font-size: 15px;
+}
+
+.calculator-card {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  overflow: hidden;
+  border: 1px solid #e7ece6;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 20px 55px rgba(37, 61, 47, 0.07);
+}
+
+.form-panel { padding: 37px 43px 31px; }
+
+.panel-heading, .result-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.step-label { color: #8a9b91; }
+
+.panel-heading h2 {
+  margin: 8px 0 27px;
+  color: #293a33;
+  font: 600 21px 'Manrope', sans-serif;
+  letter-spacing: -0.6px;
+}
+
+.lock-mark {
+  align-self: flex-start;
+  color: #a0b7a5;
+  font-size: 21px;
+}
+
+.field { margin-bottom: 22px; }
+
+.field label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+  color: #394a42;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field-number { color: #9baa9f; font-size: 10px; font-weight: 700; }
+
+.input-wrap {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  border: 1px solid #e2e8e2;
+  border-radius: 8px;
+  background: #fcfdfc;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-wrap:focus-within {
+  border-color: #7a9c83;
+  box-shadow: 0 0 0 3px rgba(95, 140, 108, 0.12);
+}
+
+.input-wrap.input-error { border-color: #c76158; }
+
+.input-wrap input {
+  width: 100%;
+  min-width: 0;
+  height: 47px;
+  padding: 0 14px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #25372f;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.input-wrap input::-webkit-inner-spin-button,
+.input-wrap input::-webkit-outer-spin-button { margin: 0; }
+
+.input-suffix {
+  flex: 0 0 auto;
+  margin-right: 13px;
+  color: #91a096;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.65px;
+}
+
+.field-hint, .field-error {
+  margin: 7px 0 0 19px;
+  color: #909b94;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.field-error { color: #ad453d; }
+
+.privacy-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 28px 0 0;
+  padding-top: 17px;
+  border-top: 1px solid #eef1ed;
+  color: #849188;
+  font-size: 11px;
+}
+
+.privacy-note span { color: #6d9d78; }
+
+.result-panel {
+  padding: 37px 38px 31px;
+  background: #edf4ed;
+}
+
+.result-heading { margin-bottom: 47px; }
+
+.estimate-icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid #d5e4d7;
+  border-radius: 50%;
+  color: #477b58;
+  font-size: 15px;
+}
+
+.result-label { margin: 0 0 9px; color: #708077; font-size: 13px; }
+
+.emi-value {
+  margin: 0;
+  color: #1d3e2e;
+  font: 600 clamp(28px, 3.2vw, 38px) 'Manrope', sans-serif;
+  letter-spacing: -1.5px;
+  overflow-wrap: anywhere;
+}
+
+.emi-value span {
+  color: #809187;
+  font: 500 12px 'DM Sans', sans-serif;
+  letter-spacing: 0;
+}
+
+.result-divider { height: 1px; margin: 26px 0 20px; background: #dce7dc; }
+
+.interest-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+.interest-label, .interest-caption { display: block; }
+.interest-label { color: #445a4d; font-size: 12px; font-weight: 600; }
+.interest-caption { margin-top: 4px; color: #87978c; font-size: 10px; }
+.interest-row strong { color: #365845; font: 600 16px 'Manrope', sans-serif; text-align: right; }
+
+.note-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 40px;
+  padding: 13px 14px;
+  border: 1px solid #dfe9df;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.note-icon {
+  display: grid;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #89a792;
+  border-radius: 50%;
+  color: #64836d;
+  font: 600 10px 'Manrope', sans-serif;
+}
+
+.note-card p { margin: 0; color: #75867b; font-size: 10px; line-height: 1.6; }
+
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 23px;
+  color: #98a39b;
+  font-size: 10px;
+}
+
+.page-footer > span:first-child { font-size: 9px; }
+
+@media (max-width: 720px) {
+  .page-shell { width: min(100% - 36px, 520px); }
+  .topbar { height: 70px; }
+  .calculator { padding-top: 48px; }
+  .calculator-card { grid-template-columns: 1fr; }
+  .form-panel, .result-panel { padding: 29px 25px; }
+  .result-heading { margin-bottom: 30px; }
+  .note-card { margin-top: 28px; }
+}
+
+@media (max-width: 420px) {
+  .topbar-note { font-size: 8px; letter-spacing: 0.8px; }
+  .page-footer { flex-direction: column; }
+}
